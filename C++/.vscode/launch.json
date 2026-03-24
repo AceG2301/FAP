@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug reverse.cpp",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/Random/ÜbungVector/reverse",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}/Random/ÜbungVector",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb",
+      "preLaunchTask": "build reverse.cpp"
+    }
+  ]
+}

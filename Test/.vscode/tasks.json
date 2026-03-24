@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "C++: build active file",
+            "type": "shell",
+            "command": "/usr/bin/g++",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "${file}",
+                "-o",
+                "${workspaceFolder}/${fileBasenameNoExtension}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$gcc",
+            "detail": "Compile the currently focused C++ source file with debugging symbols."
+        },
+        {
+            "label": "C: build active file",
+            "type": "shell",
+            "command": "/usr/bin/gcc",
+            "args": [
+                "-std=c17",
+                "-g",
+                "${file}",
+                "-o",
+                "${workspaceFolder}/${fileBasenameNoExtension}"
+            ],
+            "group": "build",
+            "problemMatcher": "$gcc",
+            "detail": "Compile the currently focused C source file with debugging symbols."
+        }
+    ]
+}
